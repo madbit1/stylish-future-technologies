@@ -26,7 +26,7 @@ repos are listed here only as underway projects until they ship.
 
 ## Secure AI Browser
 
-Flagship product — a privacy-first desktop browser: Tor routing with a
+Latest released product — a privacy-first desktop browser: Tor routing with a
 fail-closed kill switch, HTTPS-Only, a 230k+ domain blocklist applied before
 navigation, fingerprint countermeasures, per-tab containers, an encrypted
 local vault and optional local-only AI analysis. MIT-licensed, no telemetry.
