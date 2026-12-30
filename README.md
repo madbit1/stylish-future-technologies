@@ -1,4 +1,6 @@
-# Stylish Future Technologies
+# Stylish Future Designs
+
+[Visit the app catalogue](https://madbit1.github.io/). Older releases used the name Stylish Future Technologies.
 
 Independent software studio shipping privacy- and utility-focused tools.
 
@@ -30,4 +32,4 @@ Latest released product — a privacy-first desktop browser: Tor routing with a
 fail-closed kill switch, HTTPS-Only, a 230k+ domain blocklist applied before
 navigation, fingerprint countermeasures, per-tab containers, an encrypted
 local vault and optional local-only AI analysis. MIT-licensed, no telemetry.
-Signed releases are produced through the SignPath Foundation OSS program.
+The [first Windows release](https://github.com/madbit1/secure-ai-browser/releases/tag/v0.1.0) was published on 29 December 2026 with a per-user installer.
