@@ -8,7 +8,7 @@ Independent software studio shipping privacy- and utility-focused tools.
 
 | Project | Status | Links |
 |---|---|---|
-| **Secure AI Browser** | [v0.2.6 release notes](https://github.com/madbit1/secure-ai-browser/releases/tag/v0.2.6) | [Site](https://secure-ai-browser.hashpeekpower.workers.dev) · [Repo](https://github.com/madbit1/secure-ai-browser) · [Privacy policy](https://madbit1.github.io/secure-ai-browser-privacy.html) |
+| **Secure AI Browser** | [Latest Windows release](https://github.com/madbit1/secure-ai-browser/releases/latest) | [Site](https://secure-ai-browser.hashpeekpower.workers.dev) · [Repo](https://github.com/madbit1/secure-ai-browser) · [Privacy policy](https://madbit1.github.io/secure-ai-browser-privacy.html) |
 | **LinguaFast** | Live | [Site](https://madbit1.github.io/linguafast/) · [Repo](https://github.com/madbit1/linguafast) |
 | **Fuel Watch** | Live | [Site](https://fuel-watch-secure-site.hashpeekpower.workers.dev) |
 
@@ -32,4 +32,4 @@ Latest released product — a privacy-first desktop browser: Tor routing with a
 fail-closed kill switch, HTTPS-Only, a 230k+ domain blocklist applied before
 navigation, fingerprint countermeasures, per-tab containers, an encrypted
 local vault and optional local-only AI analysis. MIT-licensed, no telemetry.
-The [first Windows release](https://github.com/madbit1/secure-ai-browser/releases/tag/v0.1.0) was published on 29 December 2026 with a per-user installer.
+Version 0.2.7 fixes stalled downloads and shows update progress. If your update stalls, run the .exe under Assets on the [latest Windows release](https://github.com/madbit1/secure-ai-browser/releases/latest).
