@@ -8,7 +8,7 @@ Independent software studio shipping privacy- and utility-focused tools.
 
 | Project | Status | Links |
 |---|---|---|
-| **Secure AI Browser** | Released (v0.1.0) | [Site](https://secure-ai-browser.hashpeekpower.workers.dev) · [Repo](https://github.com/madbit1/secure-ai-browser) · [Privacy policy](https://secure-ai-browser.hashpeekpower.workers.dev/privacy) |
+| **Secure AI Browser** | [v0.2.3 release notes](https://github.com/madbit1/secure-ai-browser/releases/tag/v0.2.3) | [Site](https://secure-ai-browser.hashpeekpower.workers.dev) · [Repo](https://github.com/madbit1/secure-ai-browser) · [Privacy policy](https://secure-ai-browser.hashpeekpower.workers.dev/privacy) |
 | **LinguaFast** | Live | [Site](https://madbit1.github.io/linguafast/) · [Repo](https://github.com/madbit1/linguafast) |
 | **Fuel Watch** | Live | [Site](https://fuel-watch-secure-site.hashpeekpower.workers.dev) |
 
