@@ -9,17 +9,16 @@ Independent software studio shipping privacy- and utility-focused tools.
 | Project | Status | Links |
 |---|---|---|
 | **Secure AI Browser** | [Latest Windows release](https://github.com/madbit1/secure-ai-browser/releases/latest) | [Site](https://secure-ai-browser.hashpeekpower.workers.dev) · [Repo](https://github.com/madbit1/secure-ai-browser) · [Privacy policy](https://madbit1.github.io/secure-ai-browser-privacy.html) |
-| **LinguaFast** | Live | [Site](https://madbit1.github.io/linguafast/) · [Repo](https://github.com/madbit1/linguafast) |
-| **Fuel Watch** | Live | [Site](https://fuel-watch-secure-site.hashpeekpower.workers.dev) |
+| **LinguaFast** | [GitHub release](https://github.com/madbit1/linguafast-updates/releases/latest) | [Site](https://madbit1.github.io/linguafast/) · [Repo](https://github.com/madbit1/linguafast) |
+| **Fuel Watch UK** | Live | [Site](https://fuel-watch-secure-site.hashpeekpower.workers.dev) |
+| **Optrava** | Live | [Site](https://optrava.com/) |
+| **Undelete** | Public source | [Guide](https://madbit1.github.io/undelete.html) |
+| **Brave Bookmarks Editor** | Public source | [Guide](https://madbit1.github.io/bookmarks.html) |
 
 ## Projects underway
 
 | Project | Focus | Stage |
 |---|---|---|
-| Optrava | AI travel platform | In development |
-| Undelete Tool | File-recovery utility | Released source |
-| Brave Bookmarks Editor | Cross-browser bookmark tooling | Released source |
-| Chat Translator | Real-time chat translation | In development |
 | DeVault | Vault/sync tooling | In development |
 
 Release status is what the linked repositories show; private in-development
@@ -27,8 +26,4 @@ repos are listed here only as underway projects until they ship.
 
 ## Secure AI Browser
 
-Latest released product — a privacy-first desktop browser: Tor routing with a
-fail-closed kill switch, HTTPS-Only, a 230k+ domain blocklist applied before
-navigation, fingerprint countermeasures, per-tab containers, an encrypted
-local vault and optional local-only AI analysis. MIT-licensed, no telemetry.
-Version 0.2.7 fixes stalled downloads and shows update progress. If your update stalls, run the .exe under Assets on the [latest Windows release](https://github.com/madbit1/secure-ai-browser/releases/latest).
+Use separate tabs for work and personal accounts, and store credentials in the local encrypted vault. See the [Windows guide](https://madbit1.github.io/secure-ai-browser.html) for installation, repair steps and release notes. If an update stalls, run the installer under Assets on the [latest Windows release](https://github.com/madbit1/secure-ai-browser/releases/latest).
