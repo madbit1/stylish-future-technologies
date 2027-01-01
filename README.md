@@ -16,7 +16,6 @@ Independent software studio shipping privacy- and utility-focused tools.
 
 | Project | Focus | Stage |
 |---|---|---|
-| NeuralIDE | AI-assisted development environment | In development |
 | Optrava | AI travel platform | In development |
 | Undelete Tool | File-recovery utility | Released source |
 | Brave Bookmarks Editor | Cross-browser bookmark tooling | Released source |
